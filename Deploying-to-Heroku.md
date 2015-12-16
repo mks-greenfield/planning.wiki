@@ -1,0 +1,6 @@
+- [Heroku's Node.js tutorial](https://devcenter.heroku.com/articles/how-heroku-works)
+- Setup: `heroku login`
+- Deploy for the first time: `heroku create <appname>`
+- Push to Heroku: commit all changes, then `git push heroku master`.
+- View logs: `heroku logs --tail`
+- Define a Procfile. This is in the root of your application and explicitly declares what command(s) should be executed to start the app.

@@ -2,7 +2,7 @@
 ### Resources
 
 - Interactive Tutorial covering a walk through of forks and pull requests: http://jlord.us/git-it/
-- MakerSquare's reference for their Git workflow: http://bookstrap.makersquare.com/curriculum/git-workflow-overview
+- MakerSquare's resource: http://bookstrap.makersquare.com/curriculum/git-workflow-overview
 
 ### General Workflow
 

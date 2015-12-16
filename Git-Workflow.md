@@ -1,0 +1,1 @@
+- I recommend completing this tutorial if you'd like a walk through of all the commands we will use: http://jlord.us/git-it/

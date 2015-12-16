@@ -7,7 +7,8 @@
 ### General Workflow
 
 1. Fork the repo.
-2. Clone from the forked version on your Github account to your local machine.
-3. Add a remote pointing to the **original** (upstream) repository. `git remote add upstream https://github.com/<REPOSITORY_NAME>/repository.git`
+1. Clone from the forked version on your Github account to your local machine. `git clone https://github.com/<USER-NAME>/<REPO_NAME>.git
+1. Add a remote pointing to the **original** (upstream) repository. `git remote add upstream https://github.com/<REPOSITORY_NAME>/repository.git`
+1. Create a feature branch from master. 
 
 

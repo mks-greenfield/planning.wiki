@@ -36,7 +36,7 @@
   - `git add -u`: Stage modified and deleted files only.
   - `git add [filename]`: Stage specific file.
 1. Use `git status` to verify that you've staged all files you wanted to change.
-1. 
+1. `git commit` to add changes.
 
 
 

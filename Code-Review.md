@@ -41,4 +41,4 @@ Understand why the code is necessary (bug, user experience, refactoring). Then:
   it be more clear if I rename this class/file/method/variable?")
 * Seek to understand the reviewer's perspective.
 * Try to respond to every comment.
-* Allow Scrum Master to merge your Pull Request.
+* Wait for the Scrum Master to merge your Pull Request.

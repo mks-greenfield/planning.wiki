@@ -29,9 +29,11 @@
       - refactor-...
   - View all branches: `git branch -a`
   - To create a branch off a remote branch that is not master: `git checkout -b [name_of_your_new_branch] origin/[name of remote branch]`
-
-
-
+1. Commit every time you implement a working piece of your program. Try not to add 10 lines of code in 1 file and 20 lines in another unrelated file before committing once.
+1. To stage files to commit, use one of the following:
+  - Add everything in current path: `git add .`
+  - Adds only a specific file: `git add [filename]`
+ 
 
 
 

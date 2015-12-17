@@ -38,6 +38,11 @@
 1. Use `git status` to verify that you've staged all files you wanted to change.
 1. `git commit` to add changes.
 
+#### Merging a Feature Branch and opening a Pull Request
+
+1. Push your feature branch to a branch on your forked Repository on Github: 
+
+
 
 
 

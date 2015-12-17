@@ -4,6 +4,18 @@
 - Interactive Tutorial covering a walk through of forks and pull requests: http://jlord.us/git-it/
 - MakerSquare's resource: http://bookstrap.makersquare.com/curriculum/git-workflow-overview
 
+### Checklist
+
+- [ ] Did I create my work branch off of master (didn't cut new branches from existing feature branches)?
+- [ ] Did I follow the correct naming convention for my branch?
+- [ ] Is my branch focused on a single main change?
+- [ ] Do all of my changes directly relate to this change?
+- [ ] Did I rebase the upstream master branch after I finished all my
+  work?
+- [ ] Did I write a clear pull request message detailing what changes I made?
+- [ ] Did I get a code review?
+- [ ] Did I make any requested changes from that code review?
+
 ### General Workflow
 
 #### Checking the state of your code

@@ -44,14 +44,14 @@ $ git checkout -b feat-branch origin/development
 Branch development set up to track remote branch development from origin.
 Switched to a new branch 'feat-branch'
 $ git branch -a
-$ git pull upstream development
+$ git pull --rebase upstream development
 From https://github.com/mks-greenfield/trendr
  * branch            development -> FETCH_HEAD
 Already up-to-date.
 $ git add -A
 $ git status
 $ git commit -m "[feat] Add feature"
-$ git pull upstream development
+$ git pull --rebase upstream development
 $ git push origin feat-branch
 ```
 

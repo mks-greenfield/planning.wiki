@@ -1,7 +1,4 @@
-####Resources
-
-- http://karma-runner.github.io/0.13/dev/git-commit-msg.html
-
+1. Use the present tense.
 1. When making commits to your feature branch, prefix each commit.
   - Example: `git commit -m '[feat] Add a new feature'`
   - [feat] Add a new feature
@@ -11,3 +8,6 @@
   - [test] ...
   - [doc] ...
 
+####Resources
+
+- http://karma-runner.github.io/0.13/dev/git-commit-msg.html

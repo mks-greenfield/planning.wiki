@@ -31,7 +31,7 @@
   - To create a branch off a remote branch that is not master: `git checkout -b [name_of_your_new_branch] origin/[name of remote branch]`
 1. Commit every time you implement a working piece of your program. Try not to add 10 lines of code in 1 file and 20 lines in another unrelated file before committing once.
 1. To stage files to commit, you can cover your bases by using `git add -A`. However you can use any of the following:
-  - `git add -A`: Stage All (new, modified, deleted) files.
+  - `git add -A`: Stage all (new, modified, deleted) files.
   - `git add .`: Stage new and modified files only.
   - `git add -u`: Stage modified and deleted files only.
   - `git add [filename]`: Stage specific file.

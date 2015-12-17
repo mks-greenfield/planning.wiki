@@ -3,9 +3,9 @@
 - http://karma-runner.github.io/0.13/dev/git-commit-msg.html
 
 1. When making commits to your feature branch, prefix each commit.
-  - Example: `git commit -m '[feat] Added a new feature'`
-  - [feat] Added a new feature
-  - [fix] Fixed inconsistent tests [Fixes #0]
+  - Example: `git commit -m '[feat] Add a new feature'`
+  - [feat] Add a new feature
+  - [fix] Fix inconsistent tests [Fixes #0]
   - [refactor] ...
   - [cleanup] ...
   - [test] ...

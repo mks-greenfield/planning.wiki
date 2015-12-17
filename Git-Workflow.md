@@ -40,7 +40,7 @@
 
 #### Merging a Feature Branch and opening a Pull Request
 
-1. Push your feature branch to a branch on your forked Repository on Github: 
+1. Push your feature branch to a branch on **your** forked Repository on Github: `git push origin <branch-name>`. 
 
 
 

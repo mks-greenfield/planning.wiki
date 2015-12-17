@@ -3,6 +3,7 @@
 - Client: Angular
 - Server: Express
 - Twitter API
+- D3.js, Chart.js
 - Hosting: Heroku
 - DB: TBD
 

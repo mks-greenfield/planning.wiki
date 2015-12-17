@@ -16,7 +16,8 @@
 - [ ] Did I get a code review?
 - [ ] Did I make any requested changes from that code review?
 
-### General Workflow
+General Workflow
+-----------------
 
 #### Checking the state of your code
 

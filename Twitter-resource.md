@@ -1,3 +1,7 @@
+Accessing your Twitter keys:
+
+- https://apps.twitter.com/
+
 https://github.com/jacobscarter/Twitter-API-with-Node-and-Express
 
 This repo has an app that uses the "twitter" and "twitter-js-client" npm modules.  It takes a username as input and displays Twitter information about the user.

@@ -17,7 +17,7 @@
 1. Clone from the forked version on your Github account to your local machine. `git clone https://github.com/<USER-NAME>/<REPO_NAME>.git`
 1. Add a remote pointing to the **original** (upstream) repository. `git remote add upstream https://github.com/<REPOSITORY_NAME>/repository.git`
 
-#### Writing Features
+#### Writing and Committing Features
 
 1. Create a feature branch from master. `git checkout -b [name_of_your_new_branch]`
   - Prefix your branch name with what you are working on:
@@ -30,10 +30,13 @@
   - View all branches: `git branch -a`
   - To create a branch off a remote branch that is not master: `git checkout -b [name_of_your_new_branch] origin/[name of remote branch]`
 1. Commit every time you implement a working piece of your program. Try not to add 10 lines of code in 1 file and 20 lines in another unrelated file before committing once.
-1. To stage files to commit, use one of the following:
-  - Add everything in current path: `git add .`
-  - Add only a specific file: `git add [filename]`
- 
+1. To stage files to commit, you can cover your bases by using `git add -A`. However you can use any of the following:
+  - `git add -A`: Stage All (new, modified, deleted) files.
+  - `git add .`: Stage new and modified files only.
+  - `git add -u`: Stage modified and deleted files only.
+  - `git add [filename]`: Stage specific file.
+1. Use `git status` to verify that you've staged all files you wanted to change.
+1. 
 
 
 

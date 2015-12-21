@@ -8,7 +8,7 @@
 - Returns the top 50 trending topics for a specific WOEID, if trending information is available for it.
 - This information is cached for 5 minutes.
 
-#### What other endpoints can our group use that will benefit from storing `GET trends/place` data:
+#### What other endpoints can our group use that will benefit from storing this data:
 - Use Twitter [Search API](https://dev.twitter.com/rest/public/search) to query based on stored hashtag and location data
 
 ####As a User

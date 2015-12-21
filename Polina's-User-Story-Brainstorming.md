@@ -1,4 +1,3 @@
-## Polina's User Story Brainstorming
 
 - Endpoint: `GET trends/place`
 - https://dev.twitter.com/rest/reference/get/trends/place

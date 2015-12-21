@@ -1,1 +1,1 @@
-- [Angular-nvD3v](http://krispo.github.io/angular-nvd3/#/)
+- [Angular-nvD3](http://krispo.github.io/angular-nvd3/#/)

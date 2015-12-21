@@ -4,8 +4,8 @@
 
 #### What this endpoint can do:
 
-- The tweet volume (as a number) for the last 24 hours is also returned for every trend.
 - Returns the top 50 trending topics for a specific WOEID, if trending information is available for it.
+- The tweet volume (as a number) for the last 24 hours is also returned for every trend.
 - This information is cached for 5 minutes.
 
 #### What other endpoints can our group use that will benefit from storing this data:

@@ -29,7 +29,7 @@
 - The reflog is Git's internal record of every explicit change we've made. Any time you commit, reset, branch, merge, or otherwise update what Git is focused on (technically what HEAD is pointing at), Git makes a record of that.
 
 ```
-(2.2.3) polina: trendr-MASTER (SimonDing87-development)$ git reflog
+$ git reflog
 e58f4ea HEAD@{0}: commit: [fix] Uncomment params to /test route doesn't break
 db417e9 HEAD@{1}: commit: [refactor] Fix jshint syntax errors
 7995bff HEAD@{2}: checkout: moving from master to SimonDing87-development
@@ -39,7 +39,7 @@ e8c0a51 HEAD@{3}: checkout: moving from SimonDing87-development to master
 The reflog can be focused down to just a specific branch by adding the branch name as an argument.
 
 ```
-(2.2.3) polina: trendr-MASTER (SimonDing87-development)$ git reflog show master
+$ git reflog show master
 e8c0a51 master@{0}: pull: Fast-forward
 1331dad master@{1}: commit: [doc] Edit README to test Heroku's automated deployment
 92c3c20 master@{2}: commit: [feat] Testing Github automatic deployment to Heroku
@@ -62,7 +62,7 @@ A few examples that make viewing easier:
 - git log --pretty=format:'%C(yellow)%h%C(reset) - %an [%C(green)%ar%C(reset)] %s'
 
 ```
-(2.2.3) polina: trendr-MASTER (SimonDing87-development)$ git log --pretty=format:'%C(yellow)%h%C(reset) - %an [%C(green)%ar%C(reset)] %s'
+$ git log --pretty=format:'%C(yellow)%h%C(reset) - %an [%C(green)%ar%C(reset)] %s'
 e58f4ea - Polina Soshnin [80 minutes ago] [fix] Uncomment params to /test route doesn't break
 db417e9 - Polina Soshnin [2 hours ago] [refactor] Fix jshint syntax errors
 7995bff - Polina Soshnin [2 hours ago] [fix] Remove merge conflict annotations

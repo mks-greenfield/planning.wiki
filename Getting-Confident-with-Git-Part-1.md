@@ -4,7 +4,7 @@
 >- Use a custom command line prompt to show your current Git branch and changes.
 - Always commit all the time!
 - `git stash -u` is your panic button. Stash your changes if you're not ready to commit.
-- `reflog` is Git's internal record log. It helps you get a better picture of what's going on across the whole project.
+- `reflog` is Git's internal record log. Try it out, it's pretty cool.
 - The default `git log` isn't super helpful: make it better with an alias! (see below)
 
 

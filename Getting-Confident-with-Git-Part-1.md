@@ -39,7 +39,7 @@ a5bc4f8 master@{3}: pull: Fast-forward
 From there, you could restore your branch to a previous commit, for instance 1331dad, with:
 
 ```
-git reset --hard 09682a4
+git reset --hard 1331dad
 ```
 
 ####Decorated Git Log
@@ -61,5 +61,4 @@ e7234f9 - Simon Ding [22 hours ago] [feat] Add WOEID's for various locations in 
 ```
 
 You can create an alias for it by adding it to your `.gitconfig`. Here's my [.gitconfig](https://gist.github.com/polinadotio/79b2ee8174ec30e994ff) as an example.
-
 

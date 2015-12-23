@@ -1,3 +1,13 @@
+
+>#### The tl;dr
+
+>- Use a custom command line prompt to show your current Git branch and any untracked changes.
+- Always commit all the time!
+- `git stash -u` is your panic button. Stash your changes if you're not ready to commit to them yet.
+- `reflog` is Git's internal record log. It helps you get a better picture of what's going on across the whole project.
+- The default `git log` isn't super helpful: make it better with an alias! (see below)
+
+
 ####Git Context In Prompt
 
 - One of the key features of a Git command line workflow is having the current Git context always displayed as part of the prompt.

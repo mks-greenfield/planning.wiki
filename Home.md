@@ -2,7 +2,7 @@
 
 - Client: Angular
 - Server: Express
-- API: Twitter REST and Streaming APIs
+- Twitter Public REST and Streaming APIs
 - Visualizations: Angular-nvD3, D3.js, Chart.js
 - Hosting: Heroku
 - DB: MongoDB, hosting on Mongolabs

@@ -4,6 +4,7 @@
 - Include files you forgot to add: `git add newfile && git commit --amend -no-edit`
 - Unstage a file: `git reset newfile.md`
 - Delete all changes since last commit: `git checkout .`
+- Remove your last commit: `git reset --soft HEAD^`
 
 ####Amending Commits
 

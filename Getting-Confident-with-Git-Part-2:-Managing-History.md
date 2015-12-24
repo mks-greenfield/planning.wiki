@@ -1,10 +1,10 @@
 >#### The tl;dr
 
->- Use a custom command line prompt to show your current Git branch and changes.
-- Always commit all the time!
-- `git stash -u` is your panic button. Stash your changes if you're not ready to commit.
-- `reflog` is Git's internal record log. Try it out, it's pretty cool.
-- The default `git log` isn't super helpful: make it better with an alias! (see below)
+>- Search in commits: `git log -g --grep="server"`
+- Commit history by file: `git log --oneline -- package.json`
+- Commit history by line in a file: `git blame package.json`
+- Look at a commit: `git show 0b603dc0`
+
 
 ### Managing Git History
 

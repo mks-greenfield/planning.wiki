@@ -5,9 +5,6 @@
 - Commit history by line in a file: `git blame package.json`
 - Look at a commit: `git show 0b603dc0`
 
-
-### Managing Git History
-
 ####Search Logs by Commit Message
 
 ```

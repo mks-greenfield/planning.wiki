@@ -3,7 +3,7 @@
 - Client: Angular
 - Server: Express
 - Twitter API
-- Visualizations: D3.js, Chart.js
+- Visualizations: Angular-nvD3,D3.js, Chart.js
 - Hosting: Heroku
 - DB: MongoDB, hosting on Mongolabs
 

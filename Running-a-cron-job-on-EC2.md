@@ -38,7 +38,8 @@
   - `nano /etc/sudoers`
   - Find this line: `Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin`
   - Change it to this line: `Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/usr/local/bin`
-- 
+- Clone NPM: `git clone https://github.com/isaacs/npm.git`
+- Install NPM: `cd npm`, `sudo make install` (may take a few minutes)
 
 ### Editing your files locally: Sublime + SSH/FTP
 

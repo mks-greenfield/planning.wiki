@@ -45,6 +45,7 @@
 
 ### Editing your files locally: Sublime + SSH/FTP
 
+- You shouldn't copy all your local files to EC2: find a way to edit them locally and have them sync over FTP/SSH! 
 - Goal: load remote file list and edit your files locally
 
 ### Resources

@@ -2,7 +2,7 @@
 
 - Virtual server in the cloud, specifically Amazon's cloud.
 
-###Benefits to using EC2:
+###Benefits of using EC2:
 
 - Gives you practice developing on a remote server.
 - If your job needs access to the internet and your computer turns off/loses its internet connection, you have a guaranteed server that can run your job.

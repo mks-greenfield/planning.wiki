@@ -29,7 +29,7 @@
 - Download latest version of Node.js: `git clone git://github.com/joyent/node.git`
 - Switch to node folder. `cd node`
 - Switch to current stable version: `git checkout v0.12.2`
-- Run following: `./configure`, `make`, `sudo make install`
+- Run following in order: `./configure`, `make`, `sudo make install`. This process takes ~10-15 min.
 
 ### Editing your files locally: Sublime + SSH/FTP
 

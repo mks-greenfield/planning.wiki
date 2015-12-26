@@ -1,5 +1,11 @@
 Data for Twitter trends in US Cities is currently being stored on a Mongolab instance. This is updated daily using a cron job on EC2. I have made a user called alice that you can use. Note that alice is read-only. 
 
+Each object looks like this:
+
+```
+{ "_id" : ObjectId("567f28d95744203559388185"), "trend_name" : "#WizNets", "tweet_volume" : null, "location_name" : "Philadelphia", "state" : "Pennsylvania", "woeid" : 2471217, "url" : "http://twitter.com/search?q=%23WizNets", "created_at" : ISODate("2015-12-26T23:51:13Z"), "updated_at" : ISODate("2015-12-26T23:55:05.632Z"), "__v" : 0 }
+```
+
 - Logging into Mongolab via shell: `mongo ds035503.mongolab.com:35503/mks-greenfield -u alice -p 123`
 - `show tables;`
 - General stats (not very helpful): `db.ustowntrends.stats()`

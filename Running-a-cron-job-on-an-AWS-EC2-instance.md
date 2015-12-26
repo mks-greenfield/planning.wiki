@@ -12,7 +12,7 @@
 
 ### Set up
 
-- Getting started with EC2 instances: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html
+- Getting started with EC2 instances: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html
   - Create an IAM User and Group
   - Create a Key/Pair
   - Create a Virtual Private Cloud (VPC)

@@ -18,4 +18,19 @@ Benefits to using EC2:
 ### Configure EC2 instance for Node
 
 - Update the Amazon system: `cd /home/ec2-user/`, `sudo yum update`
-- Install GCC++ and Make: 
+- Install GCC++ and Make: `sudo yum install gcc-c++ make`
+- Install openssl-dev: `sudo yum install openssl-devel`
+- Install git: `sudo yum install git`
+- Download latest version of Node.js: `git clone git://github.com/joyent/node.git`
+- Switch to node folder. `cd node`
+- Switch to current stable version: `git checkout v0.12.2`
+- Run following: `./configure`, `make`, `sudo make install`
+
+### Editing your files locally: Sublime + SSH/FTP
+
+- Goal: load remote file list and edit your files locally
+
+### Resources
+
+- https://codeforgeek.com/2015/05/setup-node-development-environment-amazon-ec2/
+

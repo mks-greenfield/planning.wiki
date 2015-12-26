@@ -10,7 +10,6 @@
 - If your cron job needs access to the internet and your computer turns off/loses its internet connection, you have a guaranteed server that can run your job.
 - If you haven't signed up for AWS services before, you can get a free year of EC2.
 - Running a cron job in Heroku is not free by default.
-- If your job needs access to the internet and your computer turns off/loses its internet connection, you have a guaranteed server that can run your job.
 
 ### Set up
 

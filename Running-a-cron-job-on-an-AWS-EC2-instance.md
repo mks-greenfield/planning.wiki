@@ -7,4 +7,10 @@ Benefits to using EC2:
 
 ### Set up
 
-- Configure command line tools: http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/Welcome.html
+- Getting started with EC2 instances: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html
+  - Create an IAM User and Group
+  - Create a Key/Pair
+  - Create a Virtual Private Cloud (VPC)
+  - Create a Security Group
+- Connecting via SSH client: `ssh -i "psoshnin-us-west-oregon-key-pair-0.pem" ec2-user@52.34.125.202`
+

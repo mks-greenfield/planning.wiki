@@ -43,7 +43,7 @@
 - Clone NPM: `git clone https://github.com/isaacs/npm.git`
 - Install NPM: `cd npm`, `sudo make install` (may take a few minutes)
 
-### Editing your files locally: Sublime + FTP
+### Editing your files locally: Sublime + SFTP
 
 - Map your local folder to a remote folder on EC2 using Sublime SFTP: https://wbond.net/sublime_packages/sftp
 

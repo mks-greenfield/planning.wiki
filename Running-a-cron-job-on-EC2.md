@@ -46,6 +46,15 @@
 ### Editing your files locally: Sublime + SFTP
 
 - Map your local folder to a remote folder on EC2 using Sublime SFTP: https://wbond.net/sublime_packages/sftp
+- After installing SFTP, Right click on your Sublime side bar and select `SFTP/FTP -> Add remote mapping`.
+- It should create a `sftp-config.json` file in your root folder. Add it to your `.gitignore`. Here's what I added to the config:
+
+```
+    "host": "52.34.125.202",
+    "user": "ec2-user",
+    "sftp_flags": ["-o IdentityFile=/Users/psoshnin/Desktop/ec2/psoshnin-us-west-oregon-key-pair-0.pem"],
+    "remote_path": "/home/ec2-user/"
+```
 
 ### Resources
 

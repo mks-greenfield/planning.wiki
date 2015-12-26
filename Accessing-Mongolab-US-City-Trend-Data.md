@@ -2,3 +2,8 @@ Data for Twitter trends in US Cities is currently being stored on a Mongolab ins
 
 - Logging into Mongolab via shell: `mongo ds035503.mongolab.com:35503/mks-greenfield -u alice -p 123`
 - `show tables;`
+- General stats (not very helpful): `db.ustowntrends.stats()`
+- `db.ustowntrends.count();`
+- By first inserted: `db.ustowntrends.findOne();`
+- `db.ustowntrends.find({"location_name" : "Austin"}).count()`
+- By last inserted: `db.ustowntrends.find({"trend_name" : "#RoyaltyQA"}).sort({$natural: -1}).limit(1);`

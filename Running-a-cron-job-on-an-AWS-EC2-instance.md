@@ -31,6 +31,15 @@
 - Switch to current stable version: `git checkout v0.12.2`
 - Run following in order: `./configure`, `make`, `sudo make install`. This process takes ~10-15 min.
 
+### Configure EC2 instance for NPM
+
+- We need to add the path where NPM modules should get installed. 
+  - `sudo su`
+  - `nano /etc/sudoers`
+  - Find this line: `Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin`
+  - Change it to this line: `Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/usr/local/bin`
+- 
+
 ### Editing your files locally: Sublime + SSH/FTP
 
 - Goal: load remote file list and edit your files locally

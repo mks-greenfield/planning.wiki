@@ -12,7 +12,7 @@ Benefits to using EC2:
   - Create a Key/Pair
   - Create a Virtual Private Cloud (VPC)
   - Create a Security Group
-- Connecting via SSH client: 
+- Connect via SSH client: 
   `ssh -i "psoshnin-us-west-oregon-key-pair-0.pem" ec2-user@52.34.125.202`
 
 ### Configure EC2 instance for Node

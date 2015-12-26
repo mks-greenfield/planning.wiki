@@ -2,7 +2,7 @@
 
 - Virtual server (aka instance) in the cloud, specifically Amazon's cloud.
 - Instances are created from Amazon Machine Images (AMI). The machine images are like templates that are configured with an operating system and other software, which determine the user’s operating environment. 
-- This tutorial uses an Amazon Linux AMI, a Linux image maintained by Amazon Web Services.
+- This guide uses an Amazon Linux AMI, a Linux image maintained by Amazon Web Services.
 
 ###Benefits of using EC2:
 

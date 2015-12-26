@@ -53,7 +53,7 @@
     "host": "52.34.125.202",
     "user": "ec2-user",
     "sftp_flags": ["-o IdentityFile=/Users/psoshnin/Desktop/ec2/psoshnin-us-west-oregon-key-pair-0.pem"],
-    "remote_path": "/home/ec2-user/"
+    "remote_path": "/home/ec2-user/cron-job/"
 ```
 
 ### Resources

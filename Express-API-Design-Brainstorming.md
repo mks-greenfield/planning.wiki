@@ -18,5 +18,13 @@ Express API Design for US City Trend data, using endpoint `/api/us`
 
 - `GET /api/us/trends`: returns all distinct trends in the last 7 days.
 - `GET /api/us/trends?name=<trendname>&q=city`: returns which cities had the trend in the last 7 days.
+- `GET /api/us/trends?name=<trendname>&q=state`: returns which states had the trend in the last 7 days.
 - `GET /api/us/trends?name=<trendname>&q=volume`: returns tweet volume of the trend across all cities in the last 7 days.
+
+#### `/us/country`
+
+- `GET /api/us/country?q=today`: returns top 10 trends today in the U.S. by number of cities having that trend.
+- `GET /api/us/country?q=weekly`: returns the top 10 trends in the last week in the U.S. by number of cities having that trend over 7 days.
+
+
 

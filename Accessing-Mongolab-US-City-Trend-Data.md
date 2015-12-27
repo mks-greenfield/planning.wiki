@@ -29,3 +29,33 @@ db.ustowntrends.find({"tweet_volume" : null}).count()
 3757
 ```
 
+create some sort of visualization that has to do with cities in the us, their trends (up to 50) and trends over time
+
+-- look at popular trends over time over geographic location
+-- each trend is a link that you can click on to see tweets related to the trend
+
+Over time, what are the popular trends in the united states? 
+
+Popular: by number of cities trending topic
+Popular: by tweet volume (not all topics have tweet volume, so not sure how good this one will be)
+
+### User stories based off this data
+
+### Searching or selecting 1 trend from a drop down
+
+- As a User I want to search for a **trend** using Angular's search feature and it will search from an availble trend list.
+- As a User, I want to select a **trend** from an available trend list.
+
+### Searching or selecting 1 City from a drop down
+
+- As a User I want to search for a **city** using Angular's search feature and it will search from an availble trend list.
+- As a User, I want to select a **city** from an available trend list.
+
+### Displaying data for 1 trend
+
+- As a User, for a trend I select I want to see which cities had that trend for the last <x> days.
+- As a User, for a trend I select I want to see the tweet volume (if applicable) of that trend for the last <x> days.
+
+
+
+

@@ -18,3 +18,8 @@ Each object looks like this:
 - By first inserted: `db.ustowntrends.findOne();`
 - `db.ustowntrends.find({"location_name" : "Austin"}).count()`
 - By last inserted: `db.ustowntrends.find({"trend_name" : "#RoyaltyQA"}).sort({$natural: -1}).limit(1);`
+
+Notes about the data
+
+- Not all trends have a 'state' parameter (I added that in a few days after starting to add data, so most trends should have it, but not all)
+- Not all trends have a tweet volume. For some reason Twitter doesn't always return this.

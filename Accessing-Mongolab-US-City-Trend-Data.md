@@ -22,4 +22,10 @@ Each object looks like this:
 Notes about the data
 
 - Not all trends have a 'state' parameter (I added that in a few days after starting to add data, so most trends should have it, but not all)
-- Not all trends have a tweet volume. For some reason Twitter doesn't always return this.
+- Not all trends have a tweet volume. In fact, a large portion of them do not appear to have this-- for some reason Twitter doesn't always return this most of the time.
+
+```
+db.ustowntrends.find({"tweet_volume" : null}).count()
+3757
+```
+

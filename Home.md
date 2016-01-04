@@ -1,5 +1,7 @@
 #### Overview of Tech Stack
 
+![](http://i.imgur.com/3yMRouV.png)
+
 - Client: Angular
 - Server: Express
 - Twitter REST API
@@ -8,7 +10,6 @@
 - Hosting: Heroku (Web), AWS EC2 (Cron Job)
 - DB: MongoDB, hosting on Mongolabs
 
-![](http://i.imgur.com/3yMRouV.png)
 
 ### Checklist to complete Greenfield
 

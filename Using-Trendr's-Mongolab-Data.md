@@ -1,8 +1,12 @@
 Quick Links:
 
-- URI: 
+- Connecting via shell: `mongo ds037165.mongolab.com:37165/mkstrendr -u readonly -p 123`
+- Mongolab URI: `mongodb://readonly:123@ds037165.mongolab.com:37165/mkstrendr`
 
-Data for Twitter trends in US Cities is currently being stored on a Mongolab instance. This is updated daily using a cron job on EC2. I have made a user called alice that you can use. Note that alice is read-only. 
+Using the `ustowntrends` table
+--------
+
+Data for Twitter trends in US Cities is currently being stored on a Mongolab instance in the table `ustowntrends`. This is updated once every 3 hours using a cron job on EC2.
 
 Each object looks like this:
 
@@ -15,7 +19,7 @@ Each object looks like this:
 "updated_at" : ISODate("2015-12-26T23:55:05.632Z"), "__v" : 0 }
 ```
 
-- Logging into Mongolab via shell: `mongo ds035503.mongolab.com:35503/mks-greenfield -u alice -p 123`
+- Logging into Mongolab via shell: `mongo ds037165.mongolab.com:37165/mkstrendr -u readonly -p 123`
 - `show tables;`
 - General stats (not very helpful): `db.ustowntrends.stats()`
 - `db.ustowntrends.count();`

@@ -4,8 +4,8 @@
 
 - Client: Angular
 - Server: Express
-- Twitter REST API
-- Yahoo Geo API
+- [Twitter REST API](https://dev.twitter.com/rest/public)
+- [Yahoo Geo API](https://developer.yahoo.com/geo/geoplanet/guide/api-reference.html#api-place)
 - Visualizations: D3.js and supported Angular libraries
 - Hosting: Heroku (Web), AWS EC2 (Cron Job)
 - DB: MongoDB, hosting on Mongolabs

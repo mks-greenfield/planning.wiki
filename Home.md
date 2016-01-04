@@ -1,3 +1,5 @@
+#### Introduction to `trendr`
+
 #### Overview of Tech Stack
 
 - Client: Angular

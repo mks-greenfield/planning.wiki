@@ -1,4 +1,6 @@
-#### Introduction to `trendr`
+#### Introduction to Trendr
+
+Discover and learn more about the latest trends on Twitter through D3.js visualizations. Trendr lets users discover what's trending in their hometown or state as well as the lifetime of daily trends.
 
 #### Overview of Tech Stack
 

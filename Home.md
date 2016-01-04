@@ -14,16 +14,7 @@ Discover and learn more about the latest trends on Twitter through D3.js visuali
 
 ![](http://i.imgur.com/3yMRouV.png)
 
+#### Product Backlog
 
-
-### Checklist to complete Greenfield
-
-####4 min Presentation
-
-Outline the following:
-
-- Product (What did you build? Why is it interesting?)
-- Tech Stack (What technologies did you use? Why?)
-- Product Backlog (GitHub Issues)
-- Documentation
+#### Documentation
 

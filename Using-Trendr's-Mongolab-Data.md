@@ -8,7 +8,7 @@ Introduction to data
 ---------
 
 - There are two tables: `ustowntrends` and `locationtrends`.
-- The following API routes are used: 
+- The following API routes are used to add data:
 
 ```
 https://dev.twitter.com/rest/reference/get/trends/place

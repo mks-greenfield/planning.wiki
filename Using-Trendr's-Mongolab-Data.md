@@ -3,7 +3,7 @@ Quick Links:
 - Connecting via shell: `mongo ds037165.mongolab.com:37165/mkstrendr -u readonly -p 123`
 - Mongolab URI: `mongodb://readonly:123@ds037165.mongolab.com:37165/mkstrendr`
 
-Using the `ustowntrends` table
+Using the ustowntrends table
 --------
 
 Data for Twitter trends in US Cities is currently being stored on a Mongolab instance in the table `ustowntrends`. This is updated once every 3 hours using a cron job on EC2.

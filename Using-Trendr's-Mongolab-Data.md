@@ -1,12 +1,27 @@
 Quick Links:
+--------
 
 - Connecting via shell: `mongo ds037165.mongolab.com:37165/mkstrendr -u readonly -p 123`
 - Mongolab URI: `mongodb://readonly:123@ds037165.mongolab.com:37165/mkstrendr`
 
+Introduction to data
+---------
+
+- There are two tables: `ustowntrends` and `locationtrends`.
+- The following API routes are used: 
+
+```
+https://dev.twitter.com/rest/reference/get/trends/place
+https://dev.twitter.com/rest/reference/get/trends/available
+https://developer.yahoo.com/geo/geoplanet/guide/api-reference.html#api-place
+```
+
+- The `City Trends over Time` and `State Trends` UI features use the `ustowntrends` table.
+- The `ustowntrends` table is updated once every 3 hours using a cron job on EC2.
+- The `locationtrends` table is updated manually.
+
 Using the ustowntrends table
 --------
-
-Data for Twitter trends in US Cities is currently being stored on a Mongolab instance in the table `ustowntrends`. This is updated once every 3 hours using a cron job on EC2.
 
 Each object looks like this:
 
@@ -29,13 +44,32 @@ Each object looks like this:
 
 ####Characteristics of the data
 
-- Not all trends have a 'state' parameter (I added that in a few days after starting to add data, so most trends should have it, but not all)
+- Not all trends have a 'state' parameter (It was added in a few days after starting to add data, so most trends should have it, but not all)
 - Not all trends have a tweet volume. In fact, a large portion of them do not appear to have this-- for some reason Twitter doesn't always return this most of the time.
 
 ```
 db.ustowntrends.find({"tweet_volume" : null}).count()
 3757
 ```
+
+Using the locationtrends table
+--------
+
+Each object looks like this:
+
+````
+{
+   "_id": {
+       "$oid": "56883d56e53547503728006b"
+   },
+   "location": "San Diego",
+   "trend_name": "Happy New Year",
+   "tweet_volume": 1339172,
+   "created_at": "2016-01-02T21:07:08Z",
+   "__v": 0
+}
+```
+
 
 
 

@@ -1,0 +1,16 @@
+####Contributions in order of difficulty:
+
+- [easy-med] Angular UI components: expand current D3.js charts or add more using the Express routes that are available.
+- [easy-med] Express: Expose more Express routes by querying the existing data in Mongolab. 
+- [hard] Add your own cron job/API calls and populate a new database table in Mongolab. Disregard the current cron job and Mongolab account.
+- [hard] The world is your oyster. Use a completely different API.
+
+####FYIs
+
+- You only have read-only access to the tables in the current Mongolab account.
+- You do not need to call Twitter API at all if you use the existing tables. One of the tables gets updated automatically once every 3 hours.
+- You do not need to alter the cron-job repo. Altering it will not change the state of the current cron job will not do anything, as it is currently pushed to AWS.
+
+
+
+

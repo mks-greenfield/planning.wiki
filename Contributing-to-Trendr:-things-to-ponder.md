@@ -2,7 +2,7 @@
 
 - [easy-med] **Angular UI components**: expand current D3.js charts or add more using the Express routes that are available.
 - [easy-med] **Express**: Expose more Express routes by querying the existing data in Mongolab. 
-- [hard] *&Add your own cron job/API calls** and populate a new database table in Mongolab. Disregard the current cron job and Mongolab account.
+- [hard] **Add your own cron job/API calls** and populate a new database table in Mongolab. Disregard the current cron job and Mongolab account.
 - [pretty hard] The world is your oyster. Use a **completely different API** and take advantage of the current D3.js charts as inspiration for what to do next.
 
 ####FYIs

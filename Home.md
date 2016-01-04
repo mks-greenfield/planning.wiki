@@ -14,7 +14,4 @@ Discover and learn more about the latest trends on Twitter through D3.js visuali
 
 ![](http://i.imgur.com/3yMRouV.png)
 
-#### Product Backlog
-
-#### Documentation
 

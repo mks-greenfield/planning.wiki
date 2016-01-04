@@ -2,10 +2,13 @@
 
 - Client: Angular
 - Server: Express
-- Twitter Public REST and Streaming APIs
-- Visualizations: Angular-nvD3, D3.js, Chart.js
-- Hosting: Heroku
+- Twitter REST API
+- Yahoo Geo API
+- Visualizations: D3.js and supported Angular libraries
+- Hosting: Heroku (Web), AWS EC2 (Cron Job)
 - DB: MongoDB, hosting on Mongolabs
+
+![](http://i.imgur.com/3yMRouV.png)
 
 ### Checklist to complete Greenfield
 
@@ -17,5 +20,4 @@ Outline the following:
 - Tech Stack (What technologies did you use? Why?)
 - Product Backlog (GitHub Issues)
 - Documentation
-
 

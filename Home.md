@@ -1,4 +1,4 @@
-#### Overview of Greenfield Stack
+#### Overview of Tech Stack
 
 - Client: Angular
 - Server: Express
@@ -7,15 +7,15 @@
 - Hosting: Heroku
 - DB: MongoDB, hosting on Mongolabs
 
-#### Testing
+### Checklist to complete Greenfield
 
-- Unit tests on the client: Karma + Mocha
-- Unit tests on the server: Mocha
+####4 min Presentation
 
-#### Group tools
+Outline the following:
 
-- Trello for user stories
-- Floobits for remote pair programming
-- Slack
+- Product (What did you build? Why is it interesting?)
+- Tech Stack (What technologies did you use? Why?)
+- Product Backlog (GitHub Issues)
+- Documentation
 
 

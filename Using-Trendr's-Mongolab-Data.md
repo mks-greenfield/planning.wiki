@@ -19,7 +19,7 @@ https://developer.yahoo.com/geo/geoplanet/guide/api-reference.html#api-place
 - The `City Trends over Time` and `State Trends` UI features use the `ustowntrends` table.
 - The `Top City Trends` pie chart uses the `locationtrends` table.
 - The `ustowntrends` table is updated once every 3 hours using a cron job on EC2.
-- The `locationtrends` table must be updated manually by going to `http://localhost:5000/populateDatabaseWithCityTrends`. This will ping the Twitter API and the populate this table.
+- The `locationtrends` table cannot be updated since your user is read-only. I suggest not using this table if you want fresh data. 
 
 Using the ustowntrends table
 --------
